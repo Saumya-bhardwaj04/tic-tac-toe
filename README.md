@@ -17,12 +17,12 @@ A simple browser-based Tic Tac Toe game built with HTML, CSS, and vanilla JavaSc
 - Restart clears the board, resets the title, and re-enables input.
 
 ## File Structure
-- `tictactoe.html` - Markup for the game board and controls
-- `tictactoe.css` - Styling for layout, grid, and visual state
-- `tictactoe.js` - Game logic, turn handling, and win checks
+- `index.html` - Markup for the game board and controls
+- `style.css` - Styling for layout, grid, and visual state
+- `index.js` - Game logic, turn handling, and win checks
 
 ## Run Locally
-1. Open `tictactoe.html` in any modern web browser.
+1. Open `index.html` in any modern web browser.
 2. Click a square to place a mark.
 3. Use the Restart button to play again.
 

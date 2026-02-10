@@ -27,6 +27,7 @@ function startGame(e) {
         h1[0].innerText = `Match Draw`
     }
 }
+
 ticTac.addEventListener("click", startGame);
 
 function winner(){
